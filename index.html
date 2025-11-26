@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Weiterleitung...</title>
+  <script>
+    const links = [
+      "https://docs.google.com/forms/d/e/1FAIpQLSewSf8oF2moGdoL2OnS4lGcOVI5SJyEQ4vMv2-HoTzKb2GxKA/viewform?usp=dialog",
+      "https://docs.google.com/forms/d/e/1FAIpQLScOaRpmN1X7D4Yuv4k5QHoRXlBE-97zRKErESyIn3dQ4qMgkg/viewform?usp=publish-editor"
+    ];
+
+    const chosen = links[Math.floor(Math.random() * links.length)];
+
+    setTimeout(() => {
+      window.location.href = chosen;
+    }, 300);
+  </script>
+</head>
+<body>
+  <p>Bitte warten … Sie werden zur Umfrage weitergeleitet.</p>
+</body>
+</html>
